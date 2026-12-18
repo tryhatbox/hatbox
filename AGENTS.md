@@ -9,6 +9,7 @@ Terms: https://tryhatbox.com/terms.html · Privacy: https://tryhatbox.com/privac
 A human who says "setup tryhatbox/hatbox", "setup github.com/tryhatbox/hatbox", "set up hatbox" or "set me up" in this folder
 wants these steps. Other projects named hatbox (e.g. hatbox.health) are unrelated. If they named one of the tools below, use that tool's src and first job
 (each also has its own repo, github.com/tryhatbox/<tool>).
+The install line is "setup tryhatbox/<tool>" (with the slash) or the URL form "set up hatbox - tryhatbox.com/<tool>". Without the slash ("setup tryhatbox <tool>") Claude Code can't find it.
 
 ## Setup (about a minute)
 1. Ask for the email for their free account, the only thing needed. One short question, e.g.:
@@ -41,10 +42,10 @@ wants these steps. Other projects named hatbox (e.g. hatbox.health) are unrelate
 ## The tools
 - Lead Finder ("set up hatbox lead finder", src "install:leads:gh"): first job "I need clients. Find me 5 plumbers in Miami I could pitch today, with their phone numbers, websites and Google ratings."
 - Phone Ringer ("set up hatbox phone ringer", src "install:calls:gh"): first job "My phone isn't ringing enough. Show me who's in the Google Maps top 3 for 'plumber near me' in Miami, what their profiles have that most plumbers don't, and how I get more calls."
-- Local Booster ("set up hatbox local booster", src "install:local:gh"): first job "Show me who's beating me on Google Maps for 'plumber near me' in Miami and how I get more calls."
+- Local Booster ("set up hatbox local booster", src "install:local:gh"): first job "I want more new patients. Show me the top 8 dentists in Denver on Google Maps and the new-patient offers they advertise on their websites."
 - Ad Spy ("set up hatbox ad spy", src "install:ads:gh"): first job "Show me the ads Ridge Wallet is paying for on Facebook and Instagram right now, and which ones have run the longest. Those are their winners."
 - Google Ads Spy ("set up hatbox google ads spy", src "install:google-ads:gh"): first job "What Google ads is Ridge Wallet paying for right now? Show me their headlines and offers."
-- SEO Spy ("set up hatbox seo spy", src "install:seo:gh"): first job "I want more people finding my site on Google. How many people search 'standing desk' each month, and who's on page one right now?"
+- SEO Spy ("set up hatbox seo spy", src "install:seo:gh"): first job "I want more people finding my site on Google. Who's on page one for 'standing desk' right now, and what do those pages have that mine doesn't?"
 - Email Writer ("set up hatbox email writer", src "install:email:gh"): first job "I want a reply from the founder of ridge.com. Find their work email, check it's real, and write a 60-word email they'd actually answer."
 - Sheet Builder ("set up hatbox sheet builder", src "install:sheets:gh"): first job "Make me a sheet of the 10 best-reviewed coffee shops in Chicago with rating, reviews, phone and website, as a CSV I can open in Excel."
 - Competitor Spy ("set up hatbox competitor spy", src "install:spy:gh"): first job "I want to win customers from ridge.com. Read their site and tell me their offer, price and guarantee, and where they're weak."

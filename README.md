@@ -13,15 +13,16 @@ setup tryhatbox/hatbox
 ```
 
 It asks for your email, connects Hatbox and tells you what to type first. You don't type any commands. Free to
-start: 100 credits, no card. Using the Claude or ChatGPT app instead? Follow the steps at [tryhatbox.com](https://tryhatbox.com).
+start: 100 credits, no card. Type it with the slash (`setup tryhatbox hatbox` without it doesn't work). Using the Claude
+or ChatGPT app instead? Follow the steps at [tryhatbox.com](https://tryhatbox.com).
 
 Want one job done? Each tool has its own one-line install:
 
 | Tool | What it does | Tell your agent |
 |---|---|---|
 | [Lead Finder](https://github.com/tryhatbox/leads) | Get a list of local businesses you can pitch today: names, phone numbers, websites and Google ratings, straight from Google Maps. | `setup tryhatbox/leads` |
-| [Phone Ringer](https://github.com/tryhatbox/calls) | More calls for home-service businesses: see who beats you on Google Maps, what their Business Profile has that yours doesn't, and what their customers complain about, so you win the next call. | `setup tryhatbox/calls` |
-| [Local Booster](https://github.com/tryhatbox/local) | Get your phone ringing: see who beats you on Google Maps in your town, why they win, and exactly what to fix to pass them. | `setup tryhatbox/local` |
+| [Phone Ringer](https://github.com/tryhatbox/calls) | More calls for home-service businesses (plumbers, roofers, HVAC, landscapers, cleaners): see who beats you on Google Maps for your service, what their Business Profile has that yours doesn't, and what their customers complain about, so you win the next call. | `setup tryhatbox/calls` |
+| [Local Booster](https://github.com/tryhatbox/local) | Fill your chairs and tables: see who beats you on Google Maps and in Google's AI answer in your town (dentists, restaurants, med spas, any local shop), what they offer and what their customers complain about, so you know exactly what to fix to pass them. | `setup tryhatbox/local` |
 | [Ad Spy](https://github.com/tryhatbox/ads) | See every ad your competitor is paying for on Facebook and Instagram, which ones have run the longest (their winners), and the angles behind them. | `setup tryhatbox/ads` |
 | [Google Ads Spy](https://github.com/tryhatbox/google-ads) | See the Google ads your competitors pay for, with their headlines and offers, before you spend a dollar. | `setup tryhatbox/google-ads` |
 | [SEO Spy](https://github.com/tryhatbox/seo) | Find out what people actually search for and who takes that traffic on page one, so you know exactly what to write to get found on Google. | `setup tryhatbox/seo` |
