@@ -1,0 +1,17 @@
+{
+  "name": "hatbox",
+  "owner": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "plugins": [
+    {
+      "name": "hatbox",
+      "source": "./",
+      "description": "Live data and 4,400+ tools for your AI. Say \"set up hatbox\" after installing."
+    }
+  ],
+  "metadata": {
+    "description": "Hatbox by tryhatbox.com: Live data and 4,400+ tools for your AI. Say \"set up hatbox\" after installing."
+  }
+}
